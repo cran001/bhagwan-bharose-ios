@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bhagavad_gita",
+    "name": "Bhagavad Gita",
+    "description": "Timeless verse-by-verse study of the Bhagavad Gita.",
+    "chapters": 18,
+    "verses": 700,
+    "mode": "ongoing"
+  },
+  {
+    "id": "srimad_bhagavatam",
+    "name": "Srimad Bhagavatam",
+    "description": "Coming soon",
+    "chapters": 12,
+    "verses": 0,
+    "mode": "coming_soon"
+  },
+  {
+    "id": "bhakti_rasamrita_sindhu",
+    "name": "Bhakti-rasamrita-sindhu",
+    "description": "Coming soon",
+    "chapters": 0,
+    "verses": 0,
+    "mode": "coming_soon"
+  }
+]

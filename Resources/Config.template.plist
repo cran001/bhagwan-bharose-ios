@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>GOOGLE_CLIENT_ID</key>
+	<string>REPLACE_ME_IOS_GOOGLE_CLIENT_ID</string>
+	<key>GOOGLE_SERVER_CLIENT_ID</key>
+	<string>REPLACE_ME_WEB_CLIENT_ID</string>
+	<key>DELETE_ACCOUNT_URL</key>
+	<string>https://bhagwanbharose.app/delete-account.html</string>
+	<key>PRIVACY_POLICY_URL</key>
+	<string>https://bhagwanbharose.app/privacy.html</string>
+	<key>TERMS_OF_SERVICE_URL</key>
+	<string>https://bhagwanbharose.app/terms.html</string>
+	<key>CONTENT_HUB_BASE_URL</key>
+	<string>https://vraja-content-hub.vercel.app/</string>
+	<key>CALENDAR_API_BASE_URL</key>
+	<string>https://vaisnava-calendar-data-collection.gaura.space/</string>
+	<key>APP_GROUP_ID</key>
+	<string>group.com.app.bhagwanbharose</string>
+</dict>
+</plist>

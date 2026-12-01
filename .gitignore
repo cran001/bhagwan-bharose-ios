@@ -1,0 +1,15 @@
+# macOS & Xcode
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.build/
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+
+# Sensitive Firebase & App Secrets (keep *.template.plist tracked)
+GoogleService-Info.plist
+Config.plist
+*.p8
+*.p12
+*.mobileprovision

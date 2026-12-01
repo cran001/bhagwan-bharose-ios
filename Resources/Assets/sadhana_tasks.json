@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Chant Japa",
+    "description": "Chant the Hare Krishna Mahamantra on your japa mala. Each round is 108 beads.",
+    "category": "Japa",
+    "iconEmoji": "📿",
+    "targetValue": 16,
+    "unit": "rounds",
+    "isDefault": true,
+    "sortOrder": 1
+  },
+  {
+    "id": 2,
+    "title": "Read Bhagavad Gita",
+    "description": "Read and reflect upon one chapter of the Bhagavad Gita with Srila Prabhupada's purports.",
+    "category": "Study",
+    "iconEmoji": "📖",
+    "targetValue": 1,
+    "unit": "chapter",
+    "isDefault": true,
+    "sortOrder": 2
+  },
+  {
+    "id": 3,
+    "title": "Mangal Arati / Morning Prayers",
+    "description": "Wake up early and attend or perform Mangal Arati — the first worship of the day during Brahma Muhurta.",
+    "category": "Worship",
+    "iconEmoji": "🙏",
+    "targetValue": 1,
+    "unit": "time",
+    "isDefault": true,
+    "sortOrder": 3
+  },
+  {
+    "id": 4,
+    "title": "Evening Prayers",
+    "description": "Attend or perform Sandhya Arati / Gaura Arati in the evening. Recite prayers and offer a lamp.",
+    "category": "Worship",
+    "iconEmoji": "🪔",
+    "targetValue": 1,
+    "unit": "time",
+    "isDefault": true,
+    "sortOrder": 4
+  },
+  {
+    "id": 5,
+    "title": "Prasadam Only",
+    "description": "Eat only sanctified vegetarian food today — no onion, no garlic, no meat, no eggs. Offer everything to the Lord before eating.",
+    "category": "Discipline",
+    "iconEmoji": "🙏🏽",
+    "targetValue": 1,
+    "unit": "day",
+    "isDefault": true,
+    "sortOrder": 5
+  },
+  {
+    "id": 6,
+    "title": "Offer Seva to the Deity",
+    "description": "Perform a personal act of loving service — offer flowers, water, incense, food, or simply clean the altar space.",
+    "category": "Seva",
+    "iconEmoji": "🌺",
+    "targetValue": 1,
+    "unit": "time",
+    "isDefault": true,
+    "sortOrder": 6
+  }
+]
